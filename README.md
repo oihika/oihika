@@ -223,14 +223,6 @@ The project is aligned with Germany’s **Energiewende** by focusing on rooftop 
 
 This project highlights my skills in renewable energy analytics, solar PV modelling, battery storage simulation, techno-economic assessment, Python-based dashboard development, and sustainability-focused energy optimization.
 
-## 3. Techno-Economic V2G Analysis in German Cities
-
-A city-wise analysis of vehicle-to-grid flexibility in Germany, considering EV charging behavior, tariff sensitivity, battery degradation cost, and emissions impact.
-
-**Scope:** EV flexibility and V2G potential across German urban energy systems.
-**Methods/Tools:** Python, techno-economic modeling, scenario analysis, tariff comparison, degradation-cost assumptions.
-**Impact:** Explores how EVs can support grid flexibility while balancing user economics and battery aging.
-
 ---
 ## 3. 🔋 Battery Degradation-Aware PV-BESS Energy Management and Sizing for Munich Households
 
