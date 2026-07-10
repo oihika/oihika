@@ -11,36 +11,40 @@ My portfolio is designed for the **German renewable energy and smart-grid market
 **Email:** [oihikadatta10@gmail.com](mailto:oihikadatta10@gmail.com)
 
 ---
+## 🌱 Focus Areas
 
-# 🌱 Focus Areas
+### ⚡ Renewable Energy Systems
 
-## ⚡ Renewable Energy Systems
+Designing, simulating, and optimizing renewable energy systems involving solar PV, hydropower concepts, battery energy storage, and hybrid renewable integration for practical energy-management applications.
 
-Designing and simulating clean energy systems involving solar PV, hydropower concepts, battery storage, and hybrid renewable integration for practical energy-management applications.
+### ☀️ Solar PV System Design & PVsyst
 
-## 🔌 Smart Grid & Microgrid Control
+Designing and simulating grid-connected and off-grid solar PV systems using **PVsyst**, including load assessment, PV array sizing, battery bank sizing, inverter and MPPT charge controller selection, cable sizing, performance analysis, and techno-economic evaluation following industry-standard engineering practices.
+
+### 🔌 Smart Grid & Microgrid Control
 
 Developing control-oriented models for microgrids, district energy systems, grid-support strategies, and renewable energy coordination under operational constraints.
 
-## 🔋 Battery Energy Storage Systems
+### 🔋 Battery Energy Storage Systems (BESS)
 
-Modeling battery state of charge, charging/discharging behavior, grid import reduction, self-consumption improvement, and degradation-aware operation.
+Modeling battery state of charge, charging/discharging behavior, battery sizing, grid import reduction, self-consumption improvement, and degradation-aware energy management.
 
-## 🚗 EV Charging & V2G
+### 🚗 EV Charging & Vehicle-to-Grid (V2G)
 
 Analyzing EV charging flexibility, vehicle-to-grid support, battery degradation cost, tariff sensitivity, and the role of EVs in future distributed energy systems.
 
-## ☀️ Solar PV Techno-Economics
+### ☀️ Solar PV Techno-Economics
 
-Evaluating rooftop solar PV and PV-BESS systems through generation, load matching, self-sufficiency, cost savings, payback period, and CO₂ reduction.
+Evaluating rooftop solar PV and PV-BESS systems through energy yield analysis, load matching, self-consumption, self-sufficiency, cost savings, payback period, LCOE, and CO₂ emission reduction.
 
-## 📊 Grid Frequency Forecasting
+### 📊 Grid Frequency Forecasting
 
-Building data-driven forecasting models for short-term grid-frequency deviation prediction using weather features, renewable generation proxies, and machine learning.
+Building data-driven forecasting models for short-term grid-frequency deviation prediction using weather features, renewable generation proxies, and machine learning techniques.
 
-## 🐍 Python-Based Energy Simulation
+### 🐍 Python-Based Energy Simulation & Optimization
 
-Using Python, Pandas, NumPy, Matplotlib, Plotly, machine learning, optimization tools, and energy datasets to build reproducible renewable energy projects.
+Using Python, Pandas, NumPy, Matplotlib, Plotly, optimization frameworks, machine learning, and energy datasets to develop reproducible renewable energy simulations, techno-economic analyses, and smart energy management solutions.
+
 
 ---
 
