@@ -189,41 +189,204 @@ Future enhancements may include:
 `Python` `CVXPY` `Pandas` `NumPy` `Matplotlib` `Renewable Energy` `Microgrid` `Model Predictive Control` `Battery Storage` `Battery Degradation` `EV Charging` `V2G` `Heat Pumps` `Smart Grid` `Freiburg` `Germany` `Energiewende`
 
 ---
+ ## 2. ⚡ Off-Grid Solar PV System Design and Techno-Economic Analysis using PVsyst
 
-## 2.☀️ Solardach Energie Dashboard
+**Off-Grid Solar PV | Battery Energy Storage | PVsyst | Battery Sizing | Economic Analysis | Standalone Renewable Energy System**
 
-### Rooftop PV-BESS Analysis for German Cities
+**Repository:**
+https://github.com/oihika/OffGrid-PV-System-Design-PVsyst
 
-**Repository:** https://github.com/oihika/Solardach-Energie-Dashboard-Rooftop-PV-BESS-Analysis-for-German-Cities
+**Off-Grid Solar PV System Design and Techno-Economic Analysis using PVsyst** is a comprehensive engineering project that demonstrates the complete design of a standalone solar photovoltaic (PV) system for a residential load in Bilhari, Madhya Pradesh, India.
 
-**Solardach Energie Dashboard** is an interactive Python-based renewable energy analytics project designed to simulate and evaluate the performance of a residential rooftop **Solar PV + Battery Energy Storage System (PV-BESS)** across selected German cities.
+The project applies industry-standard engineering practices using **PVsyst** to design and validate an off-grid solar power system capable of supplying electrical energy independently from the utility grid. It integrates detailed load assessment, PV array sizing, battery bank sizing, inverter selection, MPPT charge controller sizing, cable sizing, system losses, and techno-economic evaluation into a complete renewable energy system design.
 
-The project combines solar energy modelling, household demand analysis, battery storage simulation, grid interaction, cost comparison, and sustainability metrics into one decision-support workflow for residential energy management.
-
-### Key Features
-
-* ☀️ Hourly solar irradiance-based PV generation analysis
-* 🏠 Residential electricity demand modelling
-* 🔋 Battery charging, discharging, and SOC simulation
-* ⚡ Grid import and export analysis
-* 💶 German electricity tariff and savings comparison
-* 📉 Payback period estimation
-* 🌱 CO₂ emission reduction calculation
-* 📊 Interactive dashboard-style visualization
-
-### Technical Scope
-
-This project uses **Python, Pandas, Matplotlib/Plotly, and energy simulation logic** to analyze how rooftop solar PV and battery storage can improve household self-consumption, reduce grid dependency, lower electricity costs, and support Germany’s clean energy transition.
-
-### Germany Relevance
-
-The project is aligned with Germany’s **Energiewende** by focusing on rooftop solar expansion, residential battery storage, self-consumption improvement, grid import reduction, and household-level decarbonization. It demonstrates how data-driven PV-BESS analysis can support smarter residential energy decisions in German cities.
-
-### Portfolio Value
-
-This project highlights my skills in renewable energy analytics, solar PV modelling, battery storage simulation, techno-economic assessment, Python-based dashboard development, and sustainability-focused energy optimization.
+The objective is to develop a technically reliable, energy-efficient, and economically feasible off-grid PV system while following practical engineering design standards used in the renewable energy industry.
 
 ---
+
+## 🌞 Project Overview
+
+The project simulates the complete design workflow of an off-grid photovoltaic power system by integrating:
+
+☀️ Daily load assessment and energy-demand analysis
+
+🔋 Battery Energy Storage System (BESS) sizing
+
+⚡ Solar PV array sizing using PVsyst
+
+🔌 Inverter sizing and DC/AC system configuration
+
+📈 MPPT charge controller sizing
+
+⚙️ Cable sizing and voltage-drop verification
+
+📉 System-loss assessment and performance evaluation
+
+💰 Techno-economic analysis of the complete system
+
+The final system configuration is designed to provide reliable energy supply while considering battery autonomy, depth of discharge (DoD), temperature correction, and overall system efficiency.
+
+---
+
+## 🏗️ System Design Workflow
+
+Residential Electrical Load
+↓
+Daily Energy Assessment
+↓
+Battery Bank Sizing
+↓
+PV Array Sizing (PVsyst)
+↓
+MPPT Charge Controller Selection
+↓
+Inverter Selection
+↓
+Cable & Protection Design
+↓
+Performance Simulation
+↓
+Techno-Economic Evaluation
+
+---
+
+## 🛠️ Technologies and Methods
+
+• PVsyst
+
+• Solar PV System Design
+
+• Load Assessment
+
+• PV Array Sizing
+
+• Battery Bank Sizing
+
+• Battery Autonomy Analysis
+
+• Depth of Discharge (DoD) Analysis
+
+• MPPT Charge Controller Sizing
+
+• Inverter Sizing
+
+• Cable Sizing
+
+• Voltage Drop Assessment
+
+• Performance Ratio Evaluation
+
+• Energy Yield Analysis
+
+• Techno-Economic Analysis
+
+---
+
+## 📊 Key Features
+
+✔ Complete off-grid PV system engineering
+
+✔ Load profile and daily energy demand analysis
+
+✔ PV array sizing using PVsyst
+
+✔ Battery sizing considering DoD and temperature correction
+
+✔ Series and parallel battery-bank configuration
+
+✔ Inverter and MPPT controller selection
+
+✔ Cable sizing and electrical protection considerations
+
+✔ Performance and energy-yield evaluation
+
+✔ Economic feasibility assessment
+
+✔ Engineering documentation and design validation
+
+---
+
+## 🌱 Portfolio Value
+
+This project demonstrates my practical understanding of professional solar PV engineering and complements my Python-based renewable energy simulations by incorporating an industry-standard software platform widely used in commercial solar projects.
+
+It highlights my ability to:
+
+• Design complete off-grid photovoltaic systems
+
+• Perform engineering calculations for battery storage systems
+
+• Configure PV arrays and battery banks
+
+• Select inverters and MPPT charge controllers
+
+• Evaluate technical and economic performance
+
+• Apply renewable energy engineering principles using professional software
+
+This project strengthens my portfolio by combining theoretical renewable energy knowledge with practical engineering design methods used in solar EPC, consulting, and project development.
+
+---
+
+## 🇩🇪 Germany Relevance
+
+Although the case study is based in India, the engineering methodology is directly applicable to international renewable energy projects.
+
+The project demonstrates skills relevant to Germany's renewable energy sector, including:
+
+• Solar PV System Engineering
+
+• Battery Energy Storage Systems (BESS)
+
+• Standalone and Hybrid Renewable Energy Systems
+
+• PV Performance Simulation
+
+• Energy System Design
+
+• Renewable Energy Project Engineering
+
+• Sustainable Energy Technologies
+
+The experience gained through PVsyst complements my Python-based renewable energy projects and reflects the multidisciplinary skills required for modern solar engineering and the ongoing energy transition.
+
+---
+
+## ⚠️ Limitations
+
+This project is an academic and portfolio-level engineering design. Certain assumptions—including load profile, component selection, battery specifications, and economic parameters—are based on the design scenario and available project data.
+
+The PVsyst simulation is intended to demonstrate engineering methodology and system optimization rather than represent a commercial installation or certified EPC design.
+
+---
+
+## 🚀 Future Scope
+
+Future enhancements may include:
+
+• Integration of real meteorological datasets from PVGIS or NASA POWER
+
+• Grid-connected and hybrid PV-BESS configurations
+
+• Lithium-ion battery comparison with lead-acid systems
+
+• Battery degradation and lifecycle-cost analysis
+
+• Sensitivity analysis for PV size, battery capacity, and system losses
+
+• Advanced financial analysis including LCOE, NPV, and IRR
+
+• Integration with Python-based optimization and forecasting models
+
+• Comparative studies between rule-based sizing and optimization-based design
+
+---
+
+**Repository Tags**
+
+PVsyst • Solar PV • Off-Grid Solar • Renewable Energy • Battery Energy Storage • BESS • PV Array Sizing • Battery Sizing • MPPT • Inverter Sizing • Cable Sizing • Techno-Economic Analysis • Solar Engineering • Energy Yield • Electrical Engineering • Sustainable Energy
+
+-----
 ## 3. 🔋 Battery Degradation-Aware PV-BESS Energy Management and Sizing for Munich Households
 
 ### Solar PV | Battery Storage | Degradation Analysis | LCOE | Payback | Second-Life EV Batteries
@@ -377,6 +540,7 @@ Future improvements may include:
 
 `Python` `Pandas` `Matplotlib` `Solar PV` `Battery Energy Storage` `PV-BESS` `Battery Degradation` `SOC` `DOD` `LCOE` `Payback Period` `Battery Sizing` `Second-Life EV Battery` `Munich` `Germany` `Energiewende`
 
+-----
 
 ## 4.  ⚡ Jabalpur Hydro–Solar–Battery Hybrid Energy Simulation
 
@@ -557,6 +721,40 @@ Planned future enhancements include:
 * Develop IEEE-style project reports for academic and professional presentation.
 ---
 
+## 5.☀️ Solardach Energie Dashboard
+
+### Rooftop PV-BESS Analysis for German Cities
+
+**Repository:** https://github.com/oihika/Solardach-Energie-Dashboard-Rooftop-PV-BESS-Analysis-for-German-Cities
+
+**Solardach Energie Dashboard** is an interactive Python-based renewable energy analytics project designed to simulate and evaluate the performance of a residential rooftop **Solar PV + Battery Energy Storage System (PV-BESS)** across selected German cities.
+
+The project combines solar energy modelling, household demand analysis, battery storage simulation, grid interaction, cost comparison, and sustainability metrics into one decision-support workflow for residential energy management.
+
+### Key Features
+
+* ☀️ Hourly solar irradiance-based PV generation analysis
+* 🏠 Residential electricity demand modelling
+* 🔋 Battery charging, discharging, and SOC simulation
+* ⚡ Grid import and export analysis
+* 💶 German electricity tariff and savings comparison
+* 📉 Payback period estimation
+* 🌱 CO₂ emission reduction calculation
+* 📊 Interactive dashboard-style visualization
+
+### Technical Scope
+
+This project uses **Python, Pandas, Matplotlib/Plotly, and energy simulation logic** to analyze how rooftop solar PV and battery storage can improve household self-consumption, reduce grid dependency, lower electricity costs, and support Germany’s clean energy transition.
+
+### Germany Relevance
+
+The project is aligned with Germany’s **Energiewende** by focusing on rooftop solar expansion, residential battery storage, self-consumption improvement, grid import reduction, and household-level decarbonization. It demonstrates how data-driven PV-BESS analysis can support smarter residential energy decisions in German cities.
+
+### Portfolio Value
+
+This project highlights my skills in renewable energy analytics, solar PV modelling, battery storage simulation, techno-economic assessment, Python-based dashboard development, and sustainability-focused energy optimization.
+
+---
 
 ## 5. 🚗 Techno-Economic Analysis of Smart EV Charging and Vehicle-to-Grid Integration for German Solar Households
 
